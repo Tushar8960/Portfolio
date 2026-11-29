@@ -26,3 +26,33 @@ nav ul {
     list-style: none;
     padding: 0;
 }
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    background-color: #dff4fa;
+}
+
+section {
+    margin-bottom: 32px;
+}
+h2 {
+    border-bottom: 2px solid #0a66c2;
+    padding-bottom: 8px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #222;
+}
+nav a:hover {
+    color: #0a66c2;
+}
+@media (max-width:600px ){
+    header {
+        flex-direction: column;
+        gap : 8px;
+    }
+}
