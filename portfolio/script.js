@@ -28,7 +28,7 @@ console.log(skills);
 const newSkills = skills.map((skill) => skill + "✔️");
 console.log(newSkills);
 
-const nums = [1, 2, 3, 4, 5];
+const nums = [100, 2, 3, 4, 5];
 console.log(nums);
 const newNums = nums.map((num) => num * 10);
 console.log(newNums);
@@ -41,3 +41,12 @@ const projects = [
 
 const iotProjects = projects.filter((p) => p.type === "iot");
 console.log(iotProjects);
+
+const reduced = nums.reduce((sum, n) => sum * n, 1);
+console.log("total : " + reduced);
+
+const maximum = nums.reduce((max, n) => {
+  console.log(max, n);
+  return max + n;
+}, 0);
+console.log(maximum);
