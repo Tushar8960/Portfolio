@@ -50,3 +50,13 @@ const maximum = nums.reduce((max, n) => {
   return max + n;
 }, 0);
 console.log(maximum);
+
+const project = {
+  title: "energy sense",
+  type: "iot",
+  year: 2026,
+  isLive: false,
+};
+
+console.log(project.title);
+console.log(project["title"]);
