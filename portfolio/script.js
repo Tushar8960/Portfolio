@@ -58,5 +58,6 @@ const project = {
   isLive: false,
 };
 
-console.log(project.title);
-console.log(project["title"]);
+const { title: t, year: y } = project;
+console.log(t);
+console.log(y);
